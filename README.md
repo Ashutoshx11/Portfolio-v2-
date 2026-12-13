@@ -1,6 +1,6 @@
 
 
-# Ashutoshx7 — Portfolio
+# Ashutoshx11 — Portfolio
 
 A minimal, fast, and interactive developer portfolio built with **Next.js 16**, **React 19**, **Tailwind CSS v4**, and **TypeScript**.
 
@@ -106,9 +106,9 @@ For other platforms, use the static or Node.js output mode configured in `next.c
 
 ## Connect
 
-- **GitHub:** [Ashutoshx7](https://github.com/Ashutoshx7)
-- **Twitter / X:** [@Ashutosh_7x7](https://x.com/Ashutosh_7x7)
-- **LinkedIn:** [Ashutosh Singh](https://www.linkedin.com/in/ashutosh-singh-855177329/)
+- **GitHub:** [Ashutoshx11](https://github.com/Ashutoshx11)
+- **Twitter / X:** [@Ashutoshx11](https://x.com/Ashutoshx11)
+- **LinkedIn:** [Ashutosh Singh](https://www.linkedin.com/in/ashutoshx11/)
 
 ---
 

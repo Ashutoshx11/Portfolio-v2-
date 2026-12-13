@@ -29,8 +29,8 @@ interface SocialProfile {
 const socialProfiles: Record<string, SocialProfile> = {
   GitHub: {
     name: "Ashutosh Singh",
-    handle: "Ashutoshx7",
-    avatar: "https://github.com/ashutoshx7.png",
+    handle: "Ashutoshx11",
+    avatar: "https://github.com/ashutoshx11.png",
     bio: "20 • Artist / Engineer • Vengeance ARC",
     location: "Delhi, India (UTC +05:30)",
     stats: [
@@ -39,9 +39,9 @@ const socialProfiles: Record<string, SocialProfile> = {
     ],
   },
   Twitter: {
-    name: "Ashutoshx7",
-    handle: "@Ashutosh_7x7",
-    avatar: "https://unavatar.io/twitter/Ashutosh_7x7",
+    name: "Ashutoshx11",
+    handle: "@Ashutoshx11",
+    avatar: "https://unavatar.io/twitter/Ashutoshx11",
     banner: true,
     bio: "20 • Artist / Engineer • 2× GSoC • Vercel OSS",
     location: "Delhi, India (UTC +05:30)",
@@ -52,8 +52,8 @@ const socialProfiles: Record<string, SocialProfile> = {
   },
   LinkedIn: {
     name: "Ashutosh Singh",
-    handle: "in/ashutoshx7",
-    avatar: "https://github.com/ashutoshx7.png",
+    handle: "in/ashutoshx11",
+    avatar: "https://github.com/ashutoshx11.png",
     banner: true,
     bio: "Building AI systems, developer tools, and open-source products.",
     location: "Lucknow, Uttar Pradesh, India",
@@ -65,7 +65,7 @@ const socialProfiles: Record<string, SocialProfile> = {
   Medium: {
     name: "Ashutosh Singh",
     handle: "@ashutoshx7",
-    avatar: "https://github.com/ashutoshx7.png",
+    avatar: "https://github.com/ashutoshx11.png",
     bio: "Writing about modern web engineering, pixel-perfect design systems, and frontend optimizations.",
     location: "Delhi, India (UTC +05:30)",
     stats: [
@@ -74,7 +74,7 @@ const socialProfiles: Record<string, SocialProfile> = {
     ],
   },
   Discord: {
-    name: "Ashutoshx7",
+    name: "Ashutoshx11",
     handle: "ashutoshsingh71",
     avatar: "/discord-avatar.png",
     bio: "Even if it's dark, keep moving forward.",
