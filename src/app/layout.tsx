@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "https://ashutoshx7.me"
   ),
-  title: "Ashutoshx7",
+  title: "Ashutoshx11",
   description:
     "Full stack developer building clean, modern websites and apps with a focus on design, functionality, and attention to detail.",
   icons: {
@@ -37,11 +37,11 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", type: "image/png", sizes: "180x180" }],
   },
   openGraph: {
-    title: "Ashutoshx7",
+    title: "Ashutoshx11",
     description:
       "Full stack developer building clean, modern websites and apps.",
     url: "https://ashutoshx7.me",
-    siteName: "Ashutoshx7",
+    siteName: "Ashutoshx11",
     type: "website",
     images: [
       {
@@ -50,17 +50,17 @@ export const metadata: Metadata = {
         width: 1024,
         height: 576,
         type: "image/jpeg",
-        alt: "Ashutoshx7 - Engineer / Artist Portfolio",
+        alt: "Ashutoshx11 - Engineer / Artist Portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ashutoshx7",
+    title: "Ashutoshx11",
     description:
       "Full stack developer building clean, modern websites and apps.",
-    site: "@Ashutosh_7x7",
-    creator: "@Ashutosh_7x7",
+    site: "@Ashutoshx11",
+    creator: "@Ashutoshx11",
     images: ["https://ashutoshx7.me/og-image.jpg"],
   },
 };
